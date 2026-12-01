@@ -10,6 +10,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 > cache trapped browsers on the broken build; a cleanup rides in-page and the
 > shipping line continued at `2.x`. Do not treat any `3.0.0` item as active.
 
+## [2.59.0] - 2026-12-01
+
+### Changed
+- CPI inflation for 2026 is now 4.2%, the average of the ten monthly prints from January to October 2026 on the 2024=100 base. It was 4.0% over nine months. October's print was 6.09%, up from 5.54% in September (MoSPI, 12 November 2026). The NDA-period average moves from 4.83% to 4.85%, and the gap to the UPA average of 7.98% narrows from 3.2 to 3.1 points. The scorecard count is unchanged.
+- Unemployment for 2026 stays at 5.1%, now the average of ten PLFS monthly bulletins from January to October 2026 on the current weekly status measure. October's rate was 4.9%. MoSPI's data service no longer returns a March figure, so March keeps the 5.1% retrieved in October. Youth unemployment averages 15.3% over the nine bulletins it returns.
+- The 2026 rupee average now covers January to October and is 94.1 to the dollar, still shown as 94.
+
 ## [2.58.0] - 2026-10-31
 
 ### Fixed
