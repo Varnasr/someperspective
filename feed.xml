@@ -7,6 +7,13 @@
   <description>Data refreshes, corrections and changes to Some Perspective.</description>
   <language>en</language>
   <item>
+    <title>October data for inflation and unemployment</title>
+    <link>https://someperspective.info/updates.html#v2.59.0</link>
+    <guid isPermaLink="false">someperspective-v2.59.0</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Inflation and unemployment for 2026 now cover January to October. October CPI inflation was 6.09%, above the Reserve Bank's 6% upper band. Changed: CPI inflation for 2026 is now 4.2%, the average of the ten monthly prints from January to October 2026 on the 2024=100 base. It was 4.0% over nine months. October's print was 6.09%, up from 5.54% in September (MoSPI, 12 November 2026). The NDA-period average moves from 4.83% to 4.85%, and the gap to the UPA average of 7.98% narrows from 3.2 to 3.1 points. Inflation is still the one measure that improved, and the scorecard count is unchanged. Changed: Unemployment for 2026 stays at 5.1%, now the average of ten PLFS monthly bulletins from January to October 2026 on the current weekly status measure. October's rate was 4.9%, against 5.0% in September. MoSPI's data service no longer returns a March figure, so March keeps the 5.1% retrieved in October. Youth unemployment on the same measure averages 15.3% over the nine bulletins it returns for January to October. Changed: The 2026 rupee average now covers January to October and is 94.1 to the dollar, still shown as 94.</description>
+  </item>
+  <item>
     <title>Growth read like for like, and what would change the conclusions</title>
     <link>https://someperspective.info/updates.html#v2.58.0</link>
     <guid isPermaLink="false">someperspective-v2.58.0</guid>
