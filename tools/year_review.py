@@ -157,7 +157,7 @@ def build(data, bf, page, write, SITE):
 
     # Scorecard
     srows = "".join(
-        f"<tr><th scope=\"row\">{escape(r['label'])}</th><td>{r['upa']:.{max(r['dp'], 1)}f}</td><td>{r['nda']:.{max(r['dp'], 1)}f}</td>"
+        f"<tr><th scope=\"row\">{escape(r['label'])}</th><td>{r['upa']:.{1 if 'rank' in r['label'] else 2}f}</td><td>{r['nda']:.{1 if 'rank' in r['label'] else 2}f}</td>"
         f"<td>{'Worse' if r['worse'] else 'Better'}</td></tr>" for r in sc_rows)
     stable = ('<div class="tw" style="overflow-x:auto" tabindex="0" role="region" aria-label="The scorecard, scrolls sideways">'
               '<table><thead><tr><th scope="col">Measure</th><th scope="col">2004-2013</th><th scope="col">2014-2026</th>'
