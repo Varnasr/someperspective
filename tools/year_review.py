@@ -2,7 +2,7 @@
 
 Every figure on the page is read from a file: the monthly series from
 data/monthly-2026.json, the annual series and the indices from data.json, the
-forecasts from data/forecasts.json and the scorecard from replication_output.json.
+forecasts from data/forecasts.json and the scorecard from the same series and rule the front page uses.
 The sentences that describe a move are worded from the numbers, and the build stops
 if a description stops being true (a series that no longer rises every month, a
 scorecard that no longer agrees with the dataset), so the page cannot drift from
@@ -73,7 +73,6 @@ def cpi_chart(months, vals):
 def build(data, bf, page, write, SITE):
     m = _j("data/monthly-2026.json")
     fc = _j("data/forecasts.json")
-    rep = _j("replication_output.json")
     months = m["months"]
     cpi = m["cpi"]["values"]
     un = m["unemployment"]["values"]
@@ -101,8 +100,13 @@ def build(data, bf, page, write, SITE):
     upa_c = bf.mean(cpi_ann[:10])
     nda_c = [v for v in cpi_ann[10:] if v is not None]
     nda_mean = sum(nda_c) / len(nda_c)
-    sc = {r["measure"]: r for r in rep["scorecard"]}
-    assert abs(sc["CPI inflation (%)"]["nda"] - round(nda_mean, 2)) < 0.006, "replication_output.json is stale"
+    # The scorecard, with the series and the direction rule the front page uses.
+    sc_rows = []
+    for key, label, unit, dp, hi_worse in bf.SCORECARD:
+        u_m, n_m = bf.era_means(bf.series(data, key))
+        sc_rows.append({"label": label, "dp": dp, "upa": u_m, "nda": n_m,
+                        "worse": (n_m > u_m) if hi_worse else (n_m < u_m)})
+    sc_worse = sum(r["worse"] for r in sc_rows)
     before = (sum(nda_c) - nda_c[-1]) / (len(nda_c) - 1)
     gap = upa_c - nda_mean
     k = 10
@@ -153,8 +157,8 @@ def build(data, bf, page, write, SITE):
 
     # Scorecard
     srows = "".join(
-        f"<tr><th scope=\"row\">{escape(r['measure'])}</th><td>{r['upa']:.{1 if 'rank' in r['measure'] else 2}f}</td><td>{r['nda']:.{1 if 'rank' in r['measure'] else 2}f}</td>"
-        f"<td>{'Worse' if r['nda_worse'] else 'Better'}</td></tr>" for r in rep["scorecard"])
+        f"<tr><th scope=\"row\">{escape(r['label'])}</th><td>{r['upa']:.{max(r['dp'], 1)}f}</td><td>{r['nda']:.{max(r['dp'], 1)}f}</td>"
+        f"<td>{'Worse' if r['worse'] else 'Better'}</td></tr>" for r in sc_rows)
     stable = ('<div class="tw" style="overflow-x:auto" tabindex="0" role="region" aria-label="The scorecard, scrolls sideways">'
               '<table><thead><tr><th scope="col">Measure</th><th scope="col">2004-2013</th><th scope="col">2014-2026</th>'
               f'<th scope="col">NDA period</th></tr></thead><tbody>{srows}</tbody></table></div>')
@@ -233,7 +237,7 @@ slipped from {eco['pressFreedom'][i25]:g} to {eco['pressFreedom'][i26]:g}. Each 
 for one year, and a year-to-year move in a coded index is smaller evidence than a trend over several.</p>
 
 <h2>The scorecard at the end of the year</h2>
-<p>Of the {rep['measures']} comparable measures, the 2014-2026 period is worse than 2004-2013 on {rep['nda_worse']}. The scorecard compares whole-period averages, records direction and not size, and makes no causal claim.</p>
+<p>Of the {len(sc_rows)} comparable measures, the 2014-2026 period is worse than 2004-2013 on {sc_worse}. The scorecard compares whole-period averages, records direction and not size, and makes no causal claim.</p>
 {stable}
 
 <h2>What 2027 will settle</h2>

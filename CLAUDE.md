@@ -249,12 +249,12 @@ no horizontal overflow on any page.
 ## The year in review page, and the monthly file behind it
 
 `/year-in-review/` is written by `tools/year_review.py` (called from `build_site.py`)
-from `data/monthly-2026.json`, `data.json`, `data/forecasts.json` and
-`replication_output.json`. The monthly file holds the 2026 inflation, unemployment,
+from `data/monthly-2026.json`, `data.json` and `data/forecasts.json`, with the
+scorecard rule of the front page. The monthly file holds the 2026 inflation, unemployment,
 youth unemployment and rupee series and is refreshed by hand: `refresh_monthly.py`
 averages the first two into `data.json` but does not write it. The builder asserts
 what its sentences say (inflation rises every month, the peak months, the highest
-and lowest forecasts, that the scorecard file agrees with the dataset), so a
+and lowest forecasts, that 2026 in `data.json` is the mean of the monthly series), so a
 refresh that breaks a description fails the build and the sentence is rewritten.
 When a new month lands, add it to the arrays and re-read the page. A new calendar
 year needs a new file and a new page, not an edit to this one.

@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.60.0] - 2026-12-24
 
 ### Added
-- A page, 2026 in review (`/year-in-review/`, built by `tools/year_review.py` from `data/monthly-2026.json`, `data.json`, `data/forecasts.json` and `replication_output.json`). The build stops if a described move stops being true. `data/monthly-2026.json` holds the monthly inflation, unemployment, youth unemployment and rupee series and is refreshed by hand.
+- A page, 2026 in review (`/year-in-review/`, built by `tools/year_review.py` from `data/monthly-2026.json`, `data.json` and `data/forecasts.json`). The build stops if a described move stops being true. `data/monthly-2026.json` holds the monthly inflation, unemployment, youth unemployment and rupee series and is refreshed by hand.
 - Response headers in `netlify.toml`: `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options: SAMEORIGIN` and `Permissions-Policy`. There is no Content-Security-Policy, because the pages carry inline styles and scripts.
 - `tools/check_data_parity.py` compares Appendix B of the paper with `data.json` for 2014 to 2026.
 
