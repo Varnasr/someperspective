@@ -11,6 +11,8 @@ Checks:
   1. Every shared numeric array in FALLBACK_DATA.economic   == data.json economic
   2. Every shared numeric array in FALLBACK_DATA.eraHistory == data.json eraHistory
   3. data.json ssi/fci/dqi (both eras) == data/compute_indices.py (the engine)
+  4. The paper's Appendix B (typed by hand in paper/paper.md) == data.json for GDP growth,
+     CPI inflation, the two income shares and the press-freedom rank, 2014 to 2026
 
 Exit 0 if all good; exit 1 with a diff if not.  Run: python3 tools/check_data_parity.py
 """
@@ -99,12 +101,39 @@ def main():
     except Exception as e:  # noqa: BLE001
         errors.append(f'could not cross-check against compute_indices.py: {e}')
 
+    # 4: Appendix B of the paper is a table typed by hand. Its 2026 inflation figure
+    # stayed at 4.0 through two releases after data.json moved to 4.2, and nothing
+    # failed, because the table is not built from the data.
+    try:
+        econ = data['economic']
+        cols = ((1, 'gdpGrowth'), (2, 'cpiInflation'), (3, 'top1Share'), (4, 'bottom50Share'), (5, 'pressFreedom'))
+        seen = 0
+        for line in open(os.path.join(ROOT, 'paper', 'paper.md'), encoding='utf-8'):
+            if not re.match(r'\| 20\d\d \|', line):
+                continue
+            cells = [c.strip() for c in line.strip().strip('|').split('|')]
+            y = int(cells[0])
+            if y not in econ['years']:
+                continue
+            seen += 1
+            i = econ['years'].index(y)
+            for col, key in cols:
+                want = econ[key][i]
+                got = None if cells[col] == 'n/a' else float(cells[col].replace('\u2212', '-'))
+                tol = 0.051 if key != 'pressFreedom' else 0.5
+                if (want is None) != (got is None) or (want is not None and abs(round(want, 1) - got) > tol):
+                    errors.append(f'paper Appendix B {y} {key}: table {got} != data.json {want}')
+        if seen != len(econ['years']):
+            errors.append(f'paper Appendix B has {seen} rows for {len(econ["years"])} years in data.json')
+    except Exception as e:  # noqa: BLE001
+        errors.append(f'could not check paper Appendix B: {e}')
+
     if errors:
         print('DATA PARITY FAILED:')
         for e in errors:
             print('  -', e)
         sys.exit(1)
-    print('Data parity OK: estimates do not overlap outturns, data.json == compute_indices.py')
+    print('Data parity OK: estimates do not overlap outturns, data.json == compute_indices.py, paper Appendix B == data.json')
 
 
 if __name__ == '__main__':

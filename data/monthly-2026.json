@@ -1,0 +1,86 @@
+{
+  "retrieved": "2026-12-24",
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November"
+  ],
+  "cpi": {
+    "values": [
+      2.74,
+      3.21,
+      3.4,
+      3.48,
+      3.93,
+      4.38,
+      4.45,
+      4.83,
+      5.54,
+      6.09,
+      6.17
+    ],
+    "source": "MoSPI, Consumer Price Index (Combined, all-India), year-on-year, base 2024=100, from api.mospi.gov.in"
+  },
+  "unemployment": {
+    "values": [
+      5.0,
+      4.9,
+      5.1,
+      5.2,
+      5.5,
+      5.5,
+      5.1,
+      5.0,
+      5.0,
+      4.9,
+      4.7
+    ],
+    "source": "MoSPI, Periodic Labour Force Survey monthly bulletins, current weekly status, persons 15 years and above, all-India, rural and urban, from api.mospi.gov.in"
+  },
+  "youthUnemployment": {
+    "values": [
+      14.7,
+      14.8,
+      15.2,
+      15.3,
+      15.9,
+      16.2,
+      15.6,
+      15.1,
+      15.2,
+      14.7,
+      14.0
+    ],
+    "source": "The same bulletins, persons aged 15 to 29"
+  },
+  "rupeeUSD": {
+    "values": [
+      90.9025,
+      90.7458,
+      92.8182,
+      93.4805,
+      95.5335,
+      94.96,
+      95.8573,
+      95.4443,
+      95.5124,
+      95.5167,
+      93.63
+    ],
+    "source": "Federal Reserve H.10 monthly averages of rupees per US dollar (FRED series EXINUS), with Dec 2025 at 90.0350",
+    "dec2025": 90.035,
+    "recordLowDaily": {
+      "value": 96.82,
+      "date": "2026-05-20",
+      "source": "Federal Reserve H.10 daily rate (FRED series DEXINUS)"
+    }
+  }
+}

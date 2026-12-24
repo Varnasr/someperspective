@@ -53,6 +53,7 @@ KICKER = {
     "walkthrough": "Guided walkthrough",
     "inflation": "Explainer",
     "care": "Explainer",
+    "year-in-review": "Year in review",
     "updates": "Updates",
 }
 

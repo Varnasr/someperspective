@@ -245,3 +245,25 @@ dashboard.
 Verified 2026-09-23 with axe-core over all 54 pages in both colour schemes at
 390x844 and at 1280x900: **522 serious or critical nodes before, 0 after**, with
 no horizontal overflow on any page.
+
+## The year in review page, and the monthly file behind it
+
+`/year-in-review/` is written by `tools/year_review.py` (called from `build_site.py`)
+from `data/monthly-2026.json`, `data.json`, `data/forecasts.json` and
+`replication_output.json`. The monthly file holds the 2026 inflation, unemployment,
+youth unemployment and rupee series and is refreshed by hand: `refresh_monthly.py`
+averages the first two into `data.json` but does not write it. The builder asserts
+what its sentences say (inflation rises every month, the peak months, the highest
+and lowest forecasts, that the scorecard file agrees with the dataset), so a
+refresh that breaks a description fails the build and the sentence is rewritten.
+When a new month lands, add it to the arrays and re-read the page. A new calendar
+year needs a new file and a new page, not an edit to this one.
+
+Appendix B of the paper is a table typed by hand. Its 2026 inflation figure sat at
+4.0 for two releases after `data.json` moved on, and nothing failed.
+`check_data_parity.py` now compares its 2014-2026 rows with `data.json`.
+
+`netlify.toml` sends four response headers and no Content-Security-Policy. The
+pages carry inline styles and scripts, so a policy that allowed them would
+restrict nothing. `X-Frame-Options: SAMEORIGIN` stops other sites framing the
+pages; remove it if embedding is ever wanted.

@@ -254,5 +254,9 @@
  "walkthrough": {
   "hash": "40d0a09ceb7e4658",
   "page": "walkthrough/index.html"
+ },
+ "year-in-review": {
+  "hash": "4fd273b592bbb032",
+  "page": "year-in-review/index.html"
  }
 }

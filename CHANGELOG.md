@@ -10,6 +10,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 > cache trapped browsers on the broken build; a cleanup rides in-page and the
 > shipping line continued at `2.x`. Do not treat any `3.0.0` item as active.
 
+## [2.60.0] - 2026-12-24
+
+### Added
+- A page, 2026 in review (`/year-in-review/`, built by `tools/year_review.py` from `data/monthly-2026.json`, `data.json`, `data/forecasts.json` and `replication_output.json`). The build stops if a described move stops being true. `data/monthly-2026.json` holds the monthly inflation, unemployment, youth unemployment and rupee series and is refreshed by hand.
+- Response headers in `netlify.toml`: `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options: SAMEORIGIN` and `Permissions-Policy`. There is no Content-Security-Policy, because the pages carry inline styles and scripts.
+- `tools/check_data_parity.py` compares Appendix B of the paper with `data.json` for 2014 to 2026.
+
+### Changed
+- CPI inflation for 2026 is now 4.4%, the average of the eleven monthly prints from January to November 2026 on the 2024=100 base. It was 4.2% over ten months. November's print was 6.17%, up from 6.09% in October. The NDA-period average moves from 4.85% to 4.86%, and the gap to the UPA average of 7.98% stays at 3.1 points. The scorecard count is unchanged.
+- Unemployment for 2026 stays at 5.1% on eleven PLFS monthly bulletins (November 4.7%); MoSPI's data service returns the March bulletin again. Youth unemployment averages 15.2% over the eleven bulletins. The 2026 rupee average covers January to November and is 94.0.
+- Forecasts: the Reserve Bank (4 December), the OECD (4 December) and the Asian Development Bank (9 December) rows are replaced. The outturn line carries the second-quarter growth of 7.9% (NSO, 30 November 2026).
+
+### Fixed
+- Appendix B of the paper showed 4.0% for 2026 CPI inflation, the figure from the September update. It is 4.4%.
+
 ## [2.59.0] - 2026-12-01
 
 ### Changed
