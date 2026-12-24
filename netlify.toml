@@ -6,3 +6,15 @@
 [build]
   command = "python3 tools/check_publish.py --stage _site"
   publish = "_site"
+
+# Response headers. Every page is static and none is meant to be framed or to
+# use the camera, microphone or location. A Content-Security-Policy is left out
+# on purpose: the pages carry inline styles and scripts, so a policy that
+# allowed them would restrict nothing.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"

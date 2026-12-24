@@ -479,6 +479,7 @@ def build():
         ("walkthrough/", "The walkthrough", "Eighteen slides that take the argument one step at a time."),
         ("analysis/", "Analyses", "Short pieces, each on one finding and the data behind it."),
         ("inflation/", "The inflation explainer", "Why the one measure that improved improved, and what that can and cannot show."),
+        ("year-in-review/", "2026 in review", "Inflation, growth, work and the rupee through the year, set beside the 2004-2013 and 2014-2026 comparison."),
         ("care/", "What GDP does not count", "Unpaid household work, measured in the Time Use Survey and missing from GDP."),
         ("downloads/research-package.html", "Data and downloads", "The dataset, replication code, technical appendix and briefs."),
         ("updates.html", "Corrections and updates", "Every change to the data and the findings, dated, with the reason."),

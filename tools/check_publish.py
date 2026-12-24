@@ -25,7 +25,7 @@ PUBLISHED = {
     "manifest.json", "sw.js", "og",
     "favicon.svg", "favicon-32.png", "apple-touch-icon.png", "assets",
     "index.html", "updates.html", "data.json",
-    "analysis", "care", "explore", "inflation", "walkthrough", "downloads", "fonts", "js",
+    "analysis", "care", "explore", "inflation", "walkthrough", "downloads", "fonts", "js", "year-in-review",
     "data", "replication_code.py", "replication_code.R",
     "LICENSE", "CITATION.cff", "README.md", "data_dictionary.md",
 }

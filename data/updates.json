@@ -2,6 +2,34 @@
   "intro": "A plain-language record of what changed on this site and when. Data on this site is revised as official releases land, and corrections are made in public.",
   "releases": [
     {
+      "version": "2.60.0",
+      "date": "2026-12-24",
+      "title": "November data, the December forecasts and a year in review",
+      "summary": "Inflation and unemployment for 2026 now cover January to November, the forecasts page carries the December releases from the Reserve Bank, the OECD and the Asian Development Bank, and a new page reviews the year.",
+      "changes": [
+        {
+          "kind": "Added",
+          "text": "A page, 2026 in review, sets the year's monthly inflation, unemployment and rupee figures, the growth outturn and forecasts, and the 2026 values of the indices beside the 2004-2013 and 2014-2026 comparison. It states each move in numbers, notes the limits of the series and lists what 2027 will settle."
+        },
+        {
+          "kind": "Changed",
+          "text": "CPI inflation for 2026 is now 4.4%, the average of the eleven monthly prints from January to November 2026 on the 2024=100 base. It was 4.2% over ten months. November's print was 6.17%, up from 6.09% in October. The NDA-period average moves from 4.85% to 4.86%, and the gap to the UPA average of 7.98% stays at 3.1 points. Inflation is still the one measure that improved, and the scorecard count is unchanged."
+        },
+        {
+          "kind": "Changed",
+          "text": "Unemployment for 2026 stays at 5.1%, now the average of eleven PLFS monthly bulletins from January to November 2026 on the current weekly status measure. November's rate was 4.7%, against 4.9% in October. MoSPI's data service returns the March bulletin again, at 5.1%. Youth unemployment on the same measure averages 15.2% over the eleven bulletins, against 15.3% over nine before. The 2026 rupee average now covers January to November and is 94.0 to the dollar, still shown as 94."
+        },
+        {
+          "kind": "Changed",
+          "text": "The forecasts page carries the December releases. The Reserve Bank's Monetary Policy Committee (2 to 4 December) projects growth of 7.5% for 2026-27 and CPI inflation of 5.3%, and raised the repo rate by 50 basis points to 6.00%. The OECD's December outlook has 7.5% for 2026-27, 6.9% for 2027-28 and inflation of 5.2%. The Asian Development Bank's December outlook has 7.1% for both years and inflation of 5.2%. The five published forecasts for 2026-27 now lie between 7.0% and 7.5%, against 7.0% and 7.1% in October. Growth in July to September 2026 was 7.9% (NSO, 30 November 2026)."
+        },
+        {
+          "kind": "Correction",
+          "text": "Appendix B of the paper showed 4.0% for 2026 consumer price inflation, the figure from the September update, and had not been revised since. It now shows 4.4%."
+        }
+      ]
+    },
+    {
       "version": "2.59.0",
       "date": "2026-12-01",
       "title": "October data for inflation and unemployment",

@@ -429,6 +429,12 @@ table above and are the work of other researchers.</p>"""
                f"{SITE}/care/", body))
 
 
+def build_year_review(data):
+    import build_front as bf
+    import year_review
+    year_review.build(data, bf, page, write, SITE)
+
+
 # --------------------------------------------------------------------------
 # Updates page + RSS (the only genuinely dated content)
 # --------------------------------------------------------------------------
@@ -658,6 +664,7 @@ def build_walkthrough():
 def build_sitemap(features, vintage):
     urls = [(f"{SITE}/", "1.0"), (f"{SITE}/explore/", "0.9"), (f"{SITE}/walkthrough/", "0.9"),
             (f"{SITE}/inflation/", "0.9"), (f"{SITE}/care/", "0.9"),
+            (f"{SITE}/year-in-review/", "0.9"),
             (f"{SITE}/updates.html", "0.8"), (f"{SITE}/analysis/", "0.8")]
     for slug in ("economy", "jobs", "inequality", "democracy", "statistics", "federalism",
                  "states", "compare", "forecasts", "primer", "voices", "methods"):
@@ -719,6 +726,7 @@ def main():
     build_updates(updates)
     build_inflation(inflation, data)
     build_care(care, data)
+    build_year_review(data)
     build_dataset(data)
     build_package(data)
     build_sitemap(features, vintage)

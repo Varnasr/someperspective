@@ -24,9 +24,9 @@ SOURCES = [
     "index.html", "explore/index.html", "data.json", "paper/paper.md", "data/METHODOLOGY.md",
     "data/updates.json", "data/features.json", "data/walkthrough.json",
     "data/inflation.json", "data/care.json", "tools/walkthrough_shell.html",
-    "data/primer.json", "data/forecasts.json", "data/voices.json",
+    "data/primer.json", "data/forecasts.json", "data/voices.json", "tools/year_review.py",
 ]
-GENERATED_DIRS = ["analysis", "care", "inflation", "walkthrough", "downloads", "explore"]
+GENERATED_DIRS = ["analysis", "care", "inflation", "walkthrough", "downloads", "explore", "year-in-review"]
 GENERATED_FILES = ["updates.html", "feed.xml"]
 
 DASH = re.compile(r"—|&mdash;|&#8212;|&#x2014;| -- ")

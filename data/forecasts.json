@@ -1,26 +1,26 @@
 {
-  "retrieved": "2026-10-19",
+  "retrieved": "2026-12-24",
   "about": "Forecasts published by other institutions for India's real GDP growth and CPI inflation. The site does not forecast GDP or inflation itself; its own projections, for series nobody forecasts, are further down. India's fiscal year runs April to March, and every row is on that basis unless its note says otherwise.",
   "outturn": {
-    "text": "MoSPI's Provisional Estimates of 5 June 2026 put real GDP growth for 2025-26 at 7.7 per cent; growth in April to June 2026, the first quarter of 2026-27, was 7.8 per cent (NSO, 31 August 2026).",
-    "url": "https://newsonair.gov.in/indias-real-gdp-grows-by-7-7-in-2025-26/"
+    "text": "MoSPI's Provisional Estimates of 5 June 2026 put real GDP growth for 2025-26 at 7.7 per cent. Growth in July to September 2026, the second quarter of 2026-27, was 7.9 per cent, after 7.8 per cent in the first, and 7.9 per cent for the first half (NSO, 30 November 2026).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758"
   },
   "budget": {
     "text": "The Union Budget for 2026-27 assumes nominal GDP growth of 10 per cent and sets a fiscal deficit of 4.3 per cent of GDP.",
     "url": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf",
-    "quote": "The GDP for FY 2026-27 is estimated at ₹393,00,393 crore, which is 10% over the Advance Estimates for FY 2025-26"
+    "quote": "The GDP for FY 2026-27 is estimated at \u20b9393,00,393 crore, which is 10% over the Advance Estimates for FY 2025-26"
   },
   "rows": [
     {
       "who": "Reserve Bank of India, Monetary Policy Committee",
-      "pub": "MPC resolution, 5 to 7 October 2026",
-      "date": "2026-10-07",
-      "g27": 7.1,
+      "pub": "MPC resolution, 2 to 4 December 2026",
+      "date": "2026-12-04",
+      "g27": 7.5,
       "g28": null,
-      "i27": 5.2,
-      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
-      "quote": "real GDP growth for 2026-27 is projected at 7.1 per cent ... CPI inflation is projected to be 5.2 per cent for 2026-27",
-      "note": "Q1 2027-28 growth projected at 7.1 per cent; the RBI publishes no full-year figure for 2027-28."
+      "i27": 5.3,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "quote": "real GDP growth for 2026-27 is projected at 7.5 per cent ... CPI inflation for 2026-27 is projected to be 5.3 per cent",
+      "note": "Q1 2027-28 growth projected at 7.2 per cent and Q2 at 7.3 per cent; the RBI publishes no full-year figure for 2027-28. The Committee raised the policy repo rate by 50 basis points to 6.00 per cent at this meeting."
     },
     {
       "who": "World Bank",
@@ -35,25 +35,25 @@
     },
     {
       "who": "OECD",
-      "pub": "Economic Outlook, Interim Report, September 2026",
-      "date": "2026-09-23",
-      "g27": 7.1,
-      "g28": 6.5,
-      "i27": 4.7,
-      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-interim-report-september-2026_f751d02b-en/full-report.html",
-      "quote": "growth is projected to fall from 7.8% in fiscal year (FY) 2025-26 to 7.1% in FY 2026-27 and 6.5% in FY 2027-28.",
-      "note": "Inflation is for calendar 2026 (4.2 per cent for 2027). Takes 2025-26 as 7.8 per cent."
+      "pub": "Economic Outlook, Volume 2026 Issue 2, December 2026",
+      "date": "2026-12-04",
+      "g27": 7.5,
+      "g28": 6.9,
+      "i27": 5.2,
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/india_f1481f14.html",
+      "quote": "Real GDP is projected to grow by 7.5% in FY2026-27, before easing to 6.9% in FY2027-28 and 7.0% in FY2028-29.",
+      "note": "Inflation is on a fiscal-year basis, 5.2 per cent for 2026-27 and 4.8 per cent for 2027-28."
     },
     {
       "who": "Asian Development Bank",
-      "pub": "Asian Development Outlook, September 2026",
-      "date": "2026-09-23",
-      "g27": 7.0,
+      "pub": "Asian Development Outlook, December 2026",
+      "date": "2026-12-09",
+      "g27": 7.1,
       "g28": 7.1,
-      "i27": 5.0,
-      "url": "https://www.adb.org/outlook/editions/september-2026",
-      "quote": "India's growth is projected at 7.0% in FY2026 (ending 31 March 2027)",
-      "note": "ADB calls 2026-27 'FY2026'. The 2027-28 growth figure is from DD News's report of the release (23 September 2026); ADB's page states 4.0 per cent inflation for 2027-28."
+      "i27": 5.2,
+      "url": "https://www.adb.org/outlook/editions/december-2026",
+      "quote": "India's growth forecast for FY2026 (ending 31 March 2027) is revised up to 7.1% from 7.0% on stronger momentum in domestic demand and exports, while the FY2027 forecast is unchanged at 7.1%.",
+      "note": "ADB calls 2026-27 'FY2026' and 2027-28 'FY2027'. Its inflation forecasts are 5.2 per cent for FY2026 and 4.3 per cent for FY2027."
     },
     {
       "who": "IMF",
