@@ -271,7 +271,7 @@ def shell(title, desc, canonical, body, depth=1, head="", typ="website", share_t
 </header>
 <main id="main">
 {body}
-<div class="slab">{social.share(title.split(": Some Perspective")[0], share_text if share_text is not None else desc, canonical)}</div>
+<div class="slab">{social.share(title.split(" | Some Perspective")[0], share_text if share_text is not None else desc, canonical)}</div>
 </main>
 <footer class="foot split">
 <div class="l"><p>Some Perspective. Analysis and data CC BY 4.0, code MIT.</p></div>
@@ -330,7 +330,7 @@ def topic_page(d, slug, title, intro, keys):
             {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}/downloads/dataset.csv"},
             {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{SITE}/data.json"}],
     }, ensure_ascii=False)
-    return shell(f"{title}: Some Perspective", intro, f"{SITE}/explore/{slug}/", body,
+    return shell(f"{title} | Some Perspective", intro, f"{SITE}/explore/{slug}/", body,
                  head=f'<script type="application/ld+json">{ld}</script>\n')
 
 
@@ -364,7 +364,7 @@ def hub(d, pages):
             '<div class="slab"><h2>All series, all years</h2><p>The full table, as published. A dot is a year with '
             'no published figure. The same data downloads as CSV and Excel from the research package.</p>'
             + year_table("All series by year", allrows) + '</div>')
-    return shell("The data: Some Perspective",
+    return shell("The data | Some Perspective",
                  "Every series on the site, one topic to a page, with its publisher and its gaps.",
                  f"{SITE}/explore/", body, depth=1)
 
@@ -411,7 +411,7 @@ th.setAttribute('aria-sort',i===c?(dir[c]?'ascending':'descending'):'none');});}
             f'<p><strong>Share of devolved taxes.</strong> {escape(d["stateReturns"]["note"])} Shown for the nine states '
             f'the PRS table covers.</p>'
             f'<p><strong>Projected seat change.</strong> {escape(st["delimNote"])}</p></div>{script}')
-    return shell("The states: Some Perspective",
+    return shell("The states | Some Perspective",
                  "Income, population, representation and fiscal transfers for India's sixteen largest states.",
                  f"{SITE}/explore/states/", body)
 
@@ -461,7 +461,7 @@ X.addEventListener('change',draw);Y.addEventListener('change',draw);draw();})();
             f'<svg id="scatter" role="img" aria-label="Scatter plot"></svg><p id="cres" aria-live="polite"></p>'
             f'<p class="byline">A correlation between two annual series says nothing about cause. Read it as a '
             f'prompt to look at the two charts side by side.</p></div>{script}')
-    return shell("Compare two series: Some Perspective",
+    return shell("Compare two series | Some Perspective",
                  "Plot any two of the site's series against each other, year by year.",
                  f"{SITE}/explore/compare/", body)
 
@@ -487,7 +487,7 @@ def methods_page(d):
             f'2004-2026. someperspective.info. Data and analysis CC BY 4.0.</p>'
             f'<div class="cards">{cards}</div></div>'
             f'<div class="slab"><h2>The source of each series</h2>{rows}</div>')
-    return shell("Sources and method: Some Perspective",
+    return shell("Sources and method | Some Perspective",
                  "The publisher and table behind every series on the site, and how the three indices are built.",
                  f"{SITE}/explore/methods/", body)
 
@@ -592,7 +592,7 @@ def forecasts_page(d):
            'of the divisible pool for 2026-31, but the index also moves with cesses, own revenue and grants, which '
            'nobody has fixed, so a projection would be a guess about those.</p></div>' + pcharts)
     body = body + arith + own
-    return shell("Forecasts: Some Perspective",
+    return shell("Forecasts | Some Perspective",
                  "Published forecasts of India's growth and inflation from the RBI, the World Bank, the OECD, the ADB and the IMF.",
                  f"{SITE}/explore/forecasts/", body)
 
@@ -613,7 +613,7 @@ def voices_page(d):
             '<div class="slab" id="human-stories"><p class="crumb"><a href="/explore/">Data</a> &rsaquo; People behind the data</p>'
             '<p class="kicker">Fieldwork</p><h1>The people behind the data</h1>'
             f'<p class="dek">{escape(v["intro"])}</p></div>' + "".join(blocks))
-    return shell("The people behind the data: Some Perspective",
+    return shell("The people behind the data | Some Perspective",
                  "Four accounts from the author's fieldwork and the public record, each beside the published figures.",
                  f"{SITE}/explore/voices/", body)
 

@@ -271,7 +271,7 @@ def build_html(meta, body, toc):
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{ihtml.escape(title)}</title>
+<title>{ihtml.escape(title)} | Some Perspective</title>
 <meta name="description" content="The full research paper on India's institutional and distributional transformation, 2004-2026.">
 <meta name="author" content="{ihtml.escape(meta.get('author',''))}">
 <link rel="canonical" href="https://someperspective.info/downloads/paper.html">
