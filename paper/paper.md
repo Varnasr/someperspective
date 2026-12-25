@@ -988,8 +988,9 @@ $V$ = V-Dem Liberal Democracy Index; $F$ = Freedom House aggregate score; $R$ = 
 
 # Appendix B: Principal series, 2004–2026
 
-Full machine-readable data: `data.json`; flat export: `downloads/dataset.csv`. GDP growth is for the fiscal year starting in April of the year shown (2014 = 2014–15): World Bank for 2004–2013, MoSPI's latest estimates on the 2011–12 base for 2014–2022 and on the 2022–23 base for 2023–2025, with no annual estimate yet for 2026–27. CPI inflation is the calendar-year average: World Bank for 2004–2013, MoSPI CPI (Combined) on base 2012=100 for 2014–2025, and the January to August average on base 2024=100 for 2026. The income shares are from Bharti, Chancel, Piketty and Somanchi (2024); n/a marks a year with no published figure.
+Full machine-readable data: `data.json`; flat export: `downloads/dataset.csv`. GDP growth is for the fiscal year starting in April of the year shown (2014 = 2014–15): World Bank for 2004–2013, MoSPI's latest estimates on the 2011–12 base for 2014–2022 and on the 2022–23 base for 2023–2025, with no annual estimate yet for 2026–27. CPI inflation is the calendar-year average: World Bank for 2004–2013, MoSPI CPI (Combined) on base 2012=100 for 2014–2025, and the January to November average on base 2024=100 for 2026. The income shares are from Bharti, Chancel, Piketty and Somanchi (2024); n/a marks a year with no published figure.
 
+<!-- appendix-b:start -->
 | Year | GDP growth | CPI inflation | Top 1% | Bottom 50% | Press rank | SSI | FCI | DQI |
 |---|---|---|---|---|---|---|---|---|
 | 2004 | 7.9 | 3.8 | 18.4 | 18.8 | 120 | 0.00 | 0.28 | 0.59 |
@@ -1015,6 +1016,7 @@ Full machine-readable data: `data.json`; flat export: `downloads/dataset.csv`. G
 | 2024 | 7.1 | 4.9 | n/a | n/a | 159 | 7.05 | 0.44 | 0.28 |
 | 2025 | 7.7 | 2.4 | n/a | n/a | 151 | 6.55 | 0.41 | 0.30 |
 | 2026 | n/a | 4.4 | n/a | n/a | 157 | 4.65 | 0.35 | 0.28 |
+<!-- appendix-b:end -->
 
 ---
 
