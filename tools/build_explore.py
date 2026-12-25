@@ -266,7 +266,7 @@ def shell(title, desc, canonical, body, depth=1, head="", typ="website", share_t
 <div class="l"><a class="name" href="/">{bf.MARK}<span>Some Perspective</span></a></div>
 <nav class="r" aria-label="Site" data-dyslexia-slot>
 <a href="/">Overview</a><a href="/explore/">Data</a><a href="/analysis/">Analyses</a>
-<a href="/downloads/paper.html">Paper</a><a href="/walkthrough/">Walkthrough</a>
+<a href="/downloads/paper.html">Paper</a><a href="/year-in-review/">2026 in review</a><a href="/walkthrough/">Walkthrough</a>
 </nav>
 </header>
 <main id="main">

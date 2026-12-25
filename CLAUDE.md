@@ -16,6 +16,7 @@ walkthrough and the paper. The downloads are hand-maintained HTML.
 # build_explore before build_site (the sitemap lists the /explore/ pages).
 python3 tools/build_master.py    # data/SP_masterdataset.csv
 python3 tools/build_front.py     # index.html
+python3 tools/build_appendix_b.py  # paper Appendix B table, from data.json
 python3 tools/build_paper.py     # downloads/paper.html and the PDF
 python3 tools/build_explore.py   # /explore/ pages (and tools/primer_page.py)
 python3 tools/build_site.py      # analyses, explainers, walkthrough, sitemap, feed, dataset, ZIP
@@ -259,9 +260,12 @@ refresh that breaks a description fails the build and the sentence is rewritten.
 When a new month lands, add it to the arrays and re-read the page. A new calendar
 year needs a new file and a new page, not an edit to this one.
 
-Appendix B of the paper is a table typed by hand. Its 2026 inflation figure sat at
-4.0 for two releases after `data.json` moved on, and nothing failed.
-`check_data_parity.py` now compares its 2014-2026 rows with `data.json`.
+Appendix B of the paper was a table typed by hand, and its 2026 inflation figure sat at
+4.0 for two releases after `data.json` moved on, and nothing failed. It is now written by
+`tools/build_appendix_b.py` between the `appendix-b` markers in `paper/paper.md`, from
+`data.json`, together with the months named in the sentence above it (from
+`data/monthly-2026.json`). Run it before `build_paper.py`; CI runs `--check`.
+`check_data_parity.py` still compares the rows with `data.json` as a second guard.
 
 `netlify.toml` sends four response headers and no Content-Security-Policy. The
 pages carry inline styles and scripts, so a policy that allowed them would

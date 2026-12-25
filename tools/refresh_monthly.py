@@ -24,7 +24,7 @@ estimates (advance, provisional, revised), and choosing which one a year carries
 is a judgement, not an average.
 
 After --write, run the builds and the checks:
-    python3 tools/build_paper.py && python3 tools/build_site.py
+    python3 tools/build_appendix_b.py && python3 tools/build_paper.py && python3 tools/build_site.py
     python3 tools/check_data_parity.py && python3 tools/check_docs_consistency.py
 
 Prose that quotes these figures (the paper, data/features.json) is not rewritten

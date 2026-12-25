@@ -527,8 +527,8 @@ def build():
 <header class="top split">
 <div class="l"><a class="name" href="/">{MARK}<span>Some Perspective</span></a></div>
 <nav class="r" aria-label="Site" data-dyslexia-slot>
-<a href="#scorecard">Scorecard</a><a href="#findings">Findings</a><a href="explore/">Explore the data</a>
-<a href="downloads/paper.html">Paper</a><a href="analysis/">Analyses</a><a href="walkthrough/">Walkthrough</a>
+<a href="#scorecard">Scorecard</a><a href="explore/">Explore the data</a>
+<a href="downloads/paper.html">Paper</a><a href="analysis/">Analyses</a><a href="year-in-review/">2026 in review</a><a href="walkthrough/">Walkthrough</a>
 </nav>
 </header>
 <main id="main">

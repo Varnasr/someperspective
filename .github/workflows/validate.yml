@@ -111,6 +111,7 @@ jobs:
         # research-package ZIP, so the paper has to be built first or the ZIP is stale,
         # and the sitemap lists the /explore/ pages, so those come before build_site.
         run: |
+          python3 tools/build_appendix_b.py --check
           python3 tools/build_paper.py --check
           python3 tools/build_projections.py --check
           python3 tools/build_explore.py --check
