@@ -339,7 +339,7 @@ def primer_page(d, be):
              '.toc li{margin:.2rem 0;break-inside:avoid}.series .tw+.tw{margin-top:1.4rem}'
              'table.data td{white-space:normal;text-align:left}table.data td:not(:last-child){white-space:nowrap}</style>')
     body = style + head + "".join(secs)
-    return be.shell("Reading the Indian economy: Some Perspective",
+    return be.shell("Reading the Indian economy | Some Perspective",
                     "A primer on how India's economy is measured, what the numbers say and who decides what counts, "
                     "with every figure sourced.",
                     f"{be.SITE}/explore/primer/", body)

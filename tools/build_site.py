@@ -207,7 +207,7 @@ def build_analysis(features, vintage):
                 f'Political Economy, 2004-2026, someperspective.info, CC BY 4.0.</p>'
                 f'<p class="nav">{" &middot; ".join(nav)}</p></div>')
         rel = os.path.join("analysis", f["slug"] + ".html")
-        write(rel, be.shell(f["title"] + ": Some Perspective", f["takeaway"],
+        write(rel, be.shell(f["title"] + " | Some Perspective", f["takeaway"],
                             f"{SITE}/analysis/{f['slug']}.html", body,
                             head=f'<script type="application/ld+json">{ld}</script>\n', typ="article",
                             share_text=f["takeaway"]))
@@ -234,7 +234,7 @@ def build_analysis(features, vintage):
             f'{he(vintage)}. Dated changes are listed on the <a href="/updates.html">updates page</a>.</p></div>'
             + "".join(blocks))
     write("analysis/index.html", be.shell(
-        "Analyses: Some Perspective",
+        "Analyses | Some Perspective",
         f"{len(features)} standing analyses of India's political economy, drawn from the Some Perspective dataset.",
         f"{SITE}/analysis/", body))
     written.append("analysis/index.html")
